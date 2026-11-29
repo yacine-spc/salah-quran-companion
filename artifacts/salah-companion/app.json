@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "رفيق الصلاة",
+    "slug": "salah-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "salah-companion",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "CFBundleLocalizations": ["ar"]
+      }
+    },
+    "android": {
+      "supportsRTL": true
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png",
+      "output": "static"
+    },
+    "splash": {
+      "backgroundColor": "#e5f5fb"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "يستخدم التطبيق موقعك لعرض مواقيت الصلاة المحلية بدقة."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

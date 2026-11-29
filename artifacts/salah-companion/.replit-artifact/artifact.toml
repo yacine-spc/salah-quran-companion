@@ -1,0 +1,24 @@
+kind = "mobile"
+previewPath = "/salah-companion/"
+title = "Salah Companion"
+description = "A calm Islamic mobile companion with the Holy Qur’an, location-based prayer times, opt-in post-prayer quiet mode, daily verse and adhkar reminders, and separate worship streaks. The interface shifts from light daylight tones to a deeper night sky as the day progresses."
+version = "1.0.0"
+id = "artifacts/salah-companion"
+router = "expo-domain"
+
+[[services]]
+name = "expo"
+ensurePreviewReachable = "/status"
+paths = [ "/salah-companion/" ]
+localPort = 21798
+
+[services.development]
+run = "pnpm --filter @workspace/salah-companion run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/salah-companion", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/salah-companion", "run", "serve" ]
+
+[services.env]
+PORT = "21798"
+BASE_PATH = "/salah-companion/"
